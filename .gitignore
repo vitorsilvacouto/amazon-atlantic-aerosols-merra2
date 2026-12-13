@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dados pesados e saídas
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep
+*.nc
+*.nc4
+*.hdf
+*.tif
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.zip
+*.xlsx
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
